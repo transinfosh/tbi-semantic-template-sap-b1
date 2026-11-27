@@ -3,6 +3,7 @@
   "date_chart": "document_detail",
   "date_column": "posting_date__day",
   "filter_dimension": "posting_date",
+  "currency_dimension": "currency",
   "amounts": {
     "net_amount": {
       "chart": "net_amount",
